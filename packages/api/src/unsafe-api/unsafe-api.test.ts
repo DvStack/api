@@ -225,6 +225,8 @@ describe('UnsafeApi', () => {
 	beforeEach(() => {
 		class MockAdapter extends HttpAdapter {
 			request = vi.fn();
+			executeRequest = vi.fn();
+			getApiError = vi.fn();
 		}
 		mockAdapter = new MockAdapter('https://api.example.com', {});
 		api = new UnsafeApi<TestApiDefinition>(mockAdapter);

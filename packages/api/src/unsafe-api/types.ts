@@ -1,4 +1,4 @@
-import { HttpMethod, Route } from '../types';
+import { HttpMethod, Route, ValueOrArray } from '../types';
 
 type IsValidValue<T> = [T] extends [void | undefined]
 	? false
@@ -82,7 +82,6 @@ export type RoutesWithMethod<TModel, K extends HttpMethod> = {
 export type ResponsePayload<T extends Route<Endpoint>, K extends HttpMethod> =
 	T[K] extends Endpoint<infer R> ? R['payload'] : never;
 
-type ValueOrArray<T> = T | T[];
 type EndpointDefinition = {
 	response?: unknown;
 	payload?: unknown;
