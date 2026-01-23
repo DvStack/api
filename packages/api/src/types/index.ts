@@ -1,2 +1,2 @@
-export * from './adapter';
 export * from './common';
+export * from './error';

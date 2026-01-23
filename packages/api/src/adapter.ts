@@ -1,5 +1,5 @@
-import { HttpMethod, RequestConfig } from './common';
-import { ApiError } from './error';
+import { HttpMethod, RequestConfig } from './types/common';
+import { ApiError } from './types/error';
 
 export type ResponseConfig<T = unknown> = {
 	request: RequestConfig;

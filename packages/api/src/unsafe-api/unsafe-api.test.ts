@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { UnsafeApi } from './unsafe-api';
-import { HttpAdapter } from '../types';
+import { HttpAdapter } from '../adapter';
 import { Endpoint } from './types';
 
 type TestApiDefinition = {
