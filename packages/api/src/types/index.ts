@@ -1,2 +1,2 @@
-export * from './unsafe.types';
+export * from './adapter';
 export * from './common';

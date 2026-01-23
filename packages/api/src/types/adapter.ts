@@ -28,10 +28,11 @@ export abstract class HttpAdapter {
 		private readonly baseUrl: string,
 		private readonly options: AdapterOptions,
 	) {}
-	abstract request: (
+	abstract request<TResponse = unknown, TPayload = unknown>(
 		method: HttpMethod,
 		path: string,
+		payload: TPayload,
 		search: Record<string, ValueOrArray<string | number | boolean>>,
 		headers: Record<string, string | number | boolean>,
-	) => Promise<unknown>;
+	): Promise<TResponse>;
 }
