@@ -5,6 +5,7 @@
     "@dvstack/api": "0.0.0"
   },
   "changesets": [
+    "serious-horses-collect",
     "tidy-meals-behave"
   ]
 }
