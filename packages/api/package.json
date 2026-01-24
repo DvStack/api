@@ -10,7 +10,11 @@
 	"main": "./dist/index.js",
 	"module": "./dist/index.mjs",
 	"types": "./dist/index.d.ts",
-	"files": [],
+	"files": [
+		"dist",
+		"CHANGELOG.md",
+		"README.md"
+	],
 	"keywords": [],
 	"packageManager": "pnpm@10.28.1",
 	"scripts": {
