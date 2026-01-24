@@ -15,7 +15,13 @@
 		"CHANGELOG.md",
 		"README.md"
 	],
-	"keywords": [],
+	"keywords": [
+		"dvstack",
+		"api",
+		"typescript",
+		"http",
+		"client"
+	],
 	"packageManager": "pnpm@10.28.1",
 	"scripts": {
 		"build": "tsup src/index.ts --format cjs,esm --minify --dts --clean",
