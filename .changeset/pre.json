@@ -4,5 +4,7 @@
   "initialVersions": {
     "@dvstack/api": "0.0.0"
   },
-  "changesets": []
+  "changesets": [
+    "tidy-meals-behave"
+  ]
 }
