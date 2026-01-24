@@ -13,9 +13,6 @@
 	"files": [],
 	"keywords": [],
 	"packageManager": "pnpm@10.28.1",
-	"publishConfig": {
-		"provenance": true
-	},
 	"scripts": {
 		"build": "tsup src/index.ts --format cjs,esm --minify --dts --clean",
 		"dev": "vitest watch --ui",
