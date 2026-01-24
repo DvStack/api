@@ -7,7 +7,7 @@
 	"keywords": [],
 	"packageManager": "pnpm@10.28.1",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"release": "pnpm run -r ci && changeset publish"
 	},
 	"devDependencies": {
 		"@changesets/cli": "^2.29.8",
