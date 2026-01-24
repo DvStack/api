@@ -29,6 +29,12 @@ importers:
 
   packages/api: {}
 
+  packages/api-adapter-fetch:
+    dependencies:
+      '@dvstack/api':
+        specifier: workspace:*
+        version: link:../api
+
 packages:
 
   '@acemir/cssom@0.9.31':

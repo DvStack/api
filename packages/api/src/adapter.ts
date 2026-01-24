@@ -140,7 +140,9 @@ export abstract class HttpAdapter {
 			}
 			return response.data;
 		} catch (err) {
-			let apiError = this.getApiError(err, requestConfig);
+			let apiError = await Promise.resolve(
+				this.getApiError(err, requestConfig),
+			).catch(() => new ApiError(0, {}, requestConfig, undefined, err));
 			if (this.options.intercept?.error) {
 				apiError = await this.options.intercept.error(apiError);
 			}
@@ -163,8 +165,11 @@ export abstract class HttpAdapter {
 	 * Converts an error into an ApiError. Must be implemented by concrete adapter classes.
 	 * @param err - The original error
 	 * @param req - The request configuration that caused the error
-	 * @returns An ApiError instance
+	 * @returns A promise that resolves to an ApiError instance
 	 * @protected
 	 */
-	protected abstract getApiError(err: unknown, req: RequestConfig): ApiError;
+	protected abstract getApiError(
+		err: unknown,
+		req: RequestConfig,
+	): Promise<ApiError>;
 }
