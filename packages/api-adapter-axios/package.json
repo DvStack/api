@@ -1,0 +1,43 @@
+{
+	"name": "@dvstack/api-adapter-axios",
+	"version": "0.0.0",
+	"license": "MIT",
+	"author": "diogoViana95",
+	"private": false,
+	"description": "",
+	"repository": "https://github.com/DvStack/api",
+	"homepage": "https://github.com/DvStack/api",
+	"main": "./dist/index.js",
+	"module": "./dist/index.mjs",
+	"types": "./dist/index.d.ts",
+	"files": [
+		"dist",
+		"CHANGELOG.md",
+		"README.md"
+	],
+	"keywords": [
+		"dvstack",
+		"api",
+		"typescript",
+		"http",
+		"adapter",
+		"axios"
+	],
+	"packageManager": "pnpm@10.28.1",
+	"scripts": {
+		"build": "tsup src/index.ts --format cjs,esm --minify --dts --clean",
+		"dev": "vitest watch --ui",
+		"test": "vitest run",
+		"lint": "tsc",
+		"ci": "pnpm run lint && pnpm run test && pnpm run build"
+	},
+	"dependencies": {
+		"@dvstack/api": "workspace:*"
+	},
+	"peerDependencies": {
+		"axios": "^1.13.2"
+	},
+	"devDependencies": {
+		"axios": "^1.13.2"
+	}
+}

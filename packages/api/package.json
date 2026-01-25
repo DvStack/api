@@ -1,6 +1,6 @@
 {
 	"name": "@dvstack/api",
-	"version": "1.0.0-rc.0",
+	"version": "1.0.0-rc.1",
 	"license": "MIT",
 	"author": "diogoViana95",
 	"private": false,
@@ -10,8 +10,18 @@
 	"main": "./dist/index.js",
 	"module": "./dist/index.mjs",
 	"types": "./dist/index.d.ts",
-	"files": [],
-	"keywords": [],
+	"files": [
+		"dist",
+		"CHANGELOG.md",
+		"README.md"
+	],
+	"keywords": [
+		"dvstack",
+		"api",
+		"typescript",
+		"http",
+		"client"
+	],
 	"packageManager": "pnpm@10.28.1",
 	"scripts": {
 		"build": "tsup src/index.ts --format cjs,esm --minify --dts --clean",
