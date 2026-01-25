@@ -16,6 +16,15 @@ A type-safe, flexible HTTP API client for TypeScript with support for path param
 - ⚡ **Lightweight** - Zero dependencies (except for your HTTP adapter)
 - 📦 **Tree-Shakeable** - ES modules with minimal bundle size
 
+## Official Adapters
+
+This library uses an adapter pattern, allowing you to use your preferred HTTP client. Official adapters:
+
+- [@dvstack/api-adapter-fetch](../api-adapter-fetch) — Native Fetch API adapter
+- [@dvstack/api-adapter-axios](../api-adapter-axios) — Axios adapter
+
+You can also implement your own by extending `HttpAdapter`.
+
 ## Installation
 
 ```bash
