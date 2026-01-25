@@ -7,7 +7,7 @@ import {
 } from '@dvstack/api';
 import axios, { AxiosResponse } from 'axios';
 
-export class FetchAdapter extends HttpAdapter {
+export class AxiosAdapter extends HttpAdapter {
 	private readonly axiosInstance = axios.create();
 	constructor(baseUrl: string, options: AdapterOptions) {
 		super(baseUrl, options);
@@ -43,13 +43,13 @@ export class FetchAdapter extends HttpAdapter {
 		req: RequestConfig,
 	): Promise<ApiError> {
 		if (!axios.isAxiosError(err) || !err.response)
-			return new ApiError(0, {}, req, err);
+			return new ApiError(0, {}, req, undefined, err);
 
 		const { status, data, headers: responseHeaders } = err.response;
 		const headers: Record<string, string> = {};
 		Object.entries(responseHeaders).forEach(([key, value]) => {
 			headers[key] = value;
 		});
-		return new ApiError(status, data, req, undefined, headers);
+		return new ApiError(status, headers, req, data);
 	}
 }
